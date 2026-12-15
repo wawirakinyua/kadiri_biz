@@ -280,6 +280,8 @@ If you change a table definition, regenerate the database code:
 ```bash
 dart run build_runner build --delete-conflicting-outputs
 ```
+You can also just click on this link to get the application
+https://github.com/wawirakinyua/kadiri_biz/releases/download/v1.0.0/Kadiri-Biz.apk
 
 **First launch.** Set up the business name, then create a PIN. Add a few items, record some sales and expenses, and open Reports. To try cloud backup, finish the Firebase setup above, then open **Backup** and write down the recovery code.
 
